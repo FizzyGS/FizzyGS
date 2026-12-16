@@ -22,9 +22,13 @@ An idea stress-test built from two AI agents: a critic that ranks the risks and 
 A one-click-per-contact sender for WhatsApp Desktop. I used it to get print quotes from a dozen shops in one sitting for a competition project. It never sends anything automatically: a person presses Enter every time.
 `PowerShell` `WinForms`
 
-#### 🎧 [Earbuds Shortcut](https://github.com/FizzyGS/earbuds-shortcut)
-One click connects your Bluetooth earbuds to a Windows PC. With CMF Buds Pro 2 it also shows live battery, noise control and sound settings, then sits in the tray at about **10 MB** of memory. It only reads from the earbuds and never changes their settings.
+#### 🎛️ [CMF Buds Control](https://github.com/FizzyGS/cmf-buds-control)
+Control CMF Buds Pro 2 from a Windows PC, without the phone app: battery, noise control, sound, touch controls and more. The card shows what the earbuds report back after every change, not just what you clicked, and it sits in the tray at about **10 MB** of memory.
 `C#` `WinForms` `Bluetooth`
+
+#### 🎧 [Earbuds Shortcut](https://github.com/FizzyGS/earbuds-shortcut)
+One click connects your Bluetooth earbuds, headphones or speaker to a Windows PC, whatever the brand. Nothing keeps running afterwards.
+`C#` `PowerShell` `Bluetooth`
 
 ---
 
