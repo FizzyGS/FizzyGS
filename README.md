@@ -1,37 +1,46 @@
-### Hi, I'm Faisal 👋
+# Hi, I'm Faisal 👋
 
 I build things with AI. I come up with the idea, design how it works, and direct [Claude Code](https://docs.claude.com/en/docs/claude-code) to build, test and ship it. Then I put it in front of real people and iterate on what they say.
 
-I care about products that are honest about what they do, that keep a human in charge, and that check their own work before anyone else sees it.
+## Windows apps
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/FizzyGS/claude-sessions-tray"><img src="https://raw.githubusercontent.com/FizzyGS/claude-sessions-tray/main/docs/hero.png" alt="Claude Sessions"></a><br><b><a href="https://github.com/FizzyGS/claude-sessions-tray">Claude Sessions</a></b><br>Which Claude Code session needs you, right now.</td>
+<td width="50%" valign="top"><a href="https://github.com/FizzyGS/laptop-shortcuts"><img src="https://raw.githubusercontent.com/FizzyGS/laptop-shortcuts/main/docs/hero.png" alt="Laptop Hub"></a><br><b><a href="https://github.com/FizzyGS/laptop-shortcuts">Laptop Shortcuts</a></b><br>Battery, quiet gaming or full power in one click.</td>
+</tr>
+<tr>
+<td valign="top"><a href="https://github.com/FizzyGS/cmf-buds-control"><img src="https://raw.githubusercontent.com/FizzyGS/cmf-buds-control/main/docs/hero.png" alt="CMF Buds Control"></a><br><b><a href="https://github.com/FizzyGS/cmf-buds-control">CMF Buds Control</a></b><br>Full control of CMF Buds Pro 2, without the phone app.</td>
+<td valign="top"><a href="https://github.com/FizzyGS/earbuds-shortcut"><img src="https://raw.githubusercontent.com/FizzyGS/earbuds-shortcut/main/docs/hero.png" alt="Earbuds Shortcut"></a><br><b><a href="https://github.com/FizzyGS/earbuds-shortcut">Earbuds Shortcut</a></b><br>Any other earbuds: connect in one click, nothing more.</td>
+</tr>
+<tr>
+<td valign="top"><a href="https://github.com/FizzyGS/market-hunter"><img src="https://raw.githubusercontent.com/FizzyGS/market-hunter/main/docs/hero.png" alt="Market Hunter"></a><br><b><a href="https://github.com/FizzyGS/market-hunter">Market Hunter</a></b><br>Searches the UAE used market and grades every listing.</td>
+<td valign="top"><a href="https://github.com/FizzyGS/whatsapp-sender"><img src="https://raw.githubusercontent.com/FizzyGS/whatsapp-sender/main/docs/hero.png" alt="WhatsApp Sender"></a><br><b><a href="https://github.com/FizzyGS/whatsapp-sender">WhatsApp Sender</a></b><br>One click per contact. You always press Send.</td>
+</tr>
+</table>
+
+## Claude Code skills
+
+<table>
+<tr>
+<td width="50%" valign="top"><a href="https://github.com/FizzyGS/lab-workflow"><img src="https://raw.githubusercontent.com/FizzyGS/lab-workflow/main/docs/hero.png" alt="The Lab Workflow"></a><br><b><a href="https://github.com/FizzyGS/lab-workflow">The Lab Workflow</a></b><br>Took a failing 3+ minute feature to <b>43.8 s</b>.</td>
+<td width="50%" valign="top"><a href="https://github.com/FizzyGS/roast-and-plan"><img src="https://raw.githubusercontent.com/FizzyGS/roast-and-plan/main/docs/hero.png" alt="Roast and Plan"></a><br><b><a href="https://github.com/FizzyGS/roast-and-plan">Roast and Plan</a></b><br>Tears an idea apart, then plans what survives.</td>
+</tr>
+</table>
+
+## Noor Tales Studio
+
+<p align="center">
+<a href="https://github.com/FizzyGS/noor-tales"><img src="https://raw.githubusercontent.com/FizzyGS/noor-tales/main/docs/media/clip-1-dawn.gif" width="23%" alt="A rooftop view of the masjid before dawn"></a>
+<a href="https://github.com/FizzyGS/noor-tales"><img src="https://raw.githubusercontent.com/FizzyGS/noor-tales/main/docs/media/clip-2-day-four.gif" width="23%" alt="The alarm, and this time he gets up"></a>
+<a href="https://github.com/FizzyGS/noor-tales"><img src="https://raw.githubusercontent.com/FizzyGS/noor-tales/main/docs/media/clip-3-community.gif" width="23%" alt="Neighbours walking to the masjid at dawn"></a>
+<a href="https://github.com/FizzyGS/noor-tales"><img src="https://raw.githubusercontent.com/FizzyGS/noor-tales/main/docs/media/clip-4-sunrise.gif" width="23%" alt="Sunrise on the masjid steps"></a>
+</p>
+
+[**Noor Tales Studio**](https://github.com/FizzyGS/noor-tales) is the AI-directed animation pipeline behind my YouTube channel [Noor Tales](https://www.youtube.com/@noor_tales100): silent animated stories about everyday Islamic practice, each from a verified source. Nothing renders in full until a person has approved a preview.
 
 ---
 
-#### 🎬 [Noor Tales Studio](https://github.com/FizzyGS/noor-tales)
-An AI-directed animation pipeline behind my YouTube channel **[Noor Tales](https://www.youtube.com/@noor_tales100)**: silent, 57-second animated stories about everyday Islamic practice, each based on a verified source. Characters drawn in a flat cartoon style move through 3D sets rendered with three.js in Remotion, over a mix of real recorded sound effects. After one video passed every automatic check and still had 12 visible problems, I rebuilt the pipeline around a **quality gate**: a full-length preview, a generated shot-by-shot review, every piece of feedback tracked, and a render that only runs on the exact version a person approved.
-`Remotion` `three.js` `Python` `Claude Code skills`
+**How I work:** ship something small that works, put it in front of real people, write down every piece of feedback, and make the tool check for that mistake next time.
 
-#### 🧪 [The Lab Workflow](https://github.com/FizzyGS/lab-workflow)
-My debugging method, packaged as a Claude Code skill: pull one broken flow out of the product into a small "lab" that reports every step's time and exact error, then fix the root causes there. It found five separate causes behind a failing feature and cut it from a 3+ minute failure to **43.8 s**.
-`Node.js` `Claude Code skill`
-
-#### 🔥 [Roast and Plan](https://github.com/FizzyGS/roast-and-plan)
-An idea stress-test built from two AI agents: a critic that ranks the risks and refuses to cheerlead, two checkpoints where I answer in my own words, and a planner that must answer every risk and then do its share of the work.
-`Claude Code agents` `Prompt design`
-
-#### 💬 [WhatsApp Sender](https://github.com/FizzyGS/whatsapp-sender)
-A one-click-per-contact sender for WhatsApp Desktop. I used it to get print quotes from a dozen shops in one sitting for a competition project. It never sends anything automatically: a person presses Enter every time.
-`PowerShell` `WinForms`
-
-#### 🎛️ [CMF Buds Control](https://github.com/FizzyGS/cmf-buds-control)
-Control CMF Buds Pro 2 from a Windows PC, without the phone app: battery, noise control, sound, touch controls and more. The card shows what the earbuds report back after every change, not just what you clicked, and it sits in the tray at about **10 MB** of memory.
-`C#` `WinForms` `Bluetooth`
-
-#### 🎧 [Earbuds Shortcut](https://github.com/FizzyGS/earbuds-shortcut)
-One click connects your Bluetooth earbuds, headphones or speaker to a Windows PC, whatever the brand. Nothing keeps running afterwards.
-`C#` `PowerShell` `Bluetooth`
-
----
-
-**How I work:** ship something small that works → put it in front of real people → write down every piece of feedback → make the tool check for that mistake next time.
-
-<sub>Building in public. Small projects, honest READMEs.</sub>
+<sub>I also keep a <a href="https://github.com/FizzyGS/claude-desktop-background">fork of Claude Desktop Background</a> with a faster restore. The original is by <a href="https://github.com/NQK923/claude-desktop-background">NQK923</a>.</sub>
