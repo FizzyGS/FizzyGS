@@ -2,6 +2,14 @@
 
 I build things with AI. I come up with the idea, design how it works, and direct [Claude Code](https://docs.claude.com/en/docs/claude-code) to build, test and ship it. Then I put it in front of real people and iterate on what they say.
 
+## Reality Check
+
+<p align="center">
+<a href="https://github.com/FizzyGS/reality-check"><img src="https://raw.githubusercontent.com/FizzyGS/reality-check/main/docs/hero.png" width="100%" alt="Reality Check marking an AI-made picture in Chrome, next to the Android app"></a>
+</p>
+
+[**Reality Check**](https://github.com/FizzyGS/reality-check) helps you spot AI-made pictures, videos and voices while you scroll, on Android and in Chrome. My team won first place with it at MBZUAI's NEXTGEN Winter Program in December 2026. I came up with the idea and led the team.
+
 ## Windows apps
 
 <table>
